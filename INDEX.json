@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e155-superorganism-test-2026-11-23",
+  "seal": "OMEGA-000000099",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-24T01:14:53Z",
+  "sealed_merkle_root": "c5fee9a64716f8297e89e43a7230c54a62157f80590ecf730c6154d7045ed515",
+  "root_matches": true,
+  "study_verdict": "see the bundle report"
+ }
+]

@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e155-superorganism-test-2026-11-23": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e155-superorganism-test-2026-11-23/",
+   "decision_id": "fd_a7d05ba3bb8c4bf9bd702ef2",
+   "ip_flagged": 0,
+   "merkle_root": "c5fee9a64716f8297e89e43a7230c54a62157f80590ecf730c6154d7045ed515",
+   "seal_label": "OMEGA-000000099",
+   "seal_number": 99,
+   "sealed_at": "2026-11-24T01:14:53Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e155_offline.py: exit 0 \u00b7 27/27 checks passed"
+  }
+ }
+}
